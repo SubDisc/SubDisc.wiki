@@ -1,4 +1,4 @@
-# Welcome to the SubDisc wiki!
+# SubDisc Parameters
 
 SubDisc offers multiple combinations of parameters. In the following section and pages, we will try to describe those parameters and their effects on the search.
 
