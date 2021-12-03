@@ -1,23 +1,33 @@
 # Target Type
 
-## SINGLE_NOMINAL
+## Single Nominal
+keyword: SINGLE_NOMINAL
 
-## SINGLE_NUMERIC
+## Single Numeric
+keyword: SINGLE_NUMERIC
 
-## MULTI_NUMERIC
+## Multi Numeric
+keyword: MULTI_NUMERIC
 
-## SINGLE_ORDINAL
+## Single Ordinal
+keyword: SINGLE_ORDINAL
 
-## DOUBLE_REGRESSION
+## Double Regression
+keyword: DOUBLE_REGRESSION
 
-## DOUBLE_CORRELATION
+## Double Correlation
+keyword: DOUBLE_CORRELATION
 
-## DOUBLE_BINARY
+## Double Binary
+keyword: DOUBLE_BINARY
 
-## SCAPE
+## Scape
+keyword: SCAPE
 
-## MULTI_LABEL
+## Multi Lable
+keyword: MULTI_LABEL
 
-## LABEL_RANKING
+## Label Ranking
+keyword: LABEL_RANKING
 
 
