@@ -1,17 +1,24 @@
 ## Single Nominal
 
+Single Nominal describes a setting where there is a single target attribute of type nominal. Although the target can have more than two values, only one of the two or more values will be the target value, thus making the target essentially binary. 
+
+
 ### Cortana Quality
 
 * keyword: CORTANA_QUALITY
 
+Cortana Quality is a scaled version of WRAcc, and thus mostly works like WRAcc. Its main difference and advantage is that the range of values does not depend on the prior distribution of the target. Regardless of this distribution, the range of CQ is always between 1 and -1. The high end of this range always indicates the top-left in ROC space, and the low end the bottom-right. Subgroups on the diagonal will have a CQ value of 0.
 
 ### WRAcc
 
 * keyword: WRACC
 
 WRAcc stands for Weighted Relative Accuracy, and was [first introduced here](https://link.springer.com/chapter/10.1007/3-540-48751-4_17). It strikes a balance between two important criteria, an unusually high target share and a large subgroup. That is, the subgroup should be both unusual and be large. It is quite easy to find subgroups that are very unusual, but often they are small, and thus are less reliable as a pattern that generalises well. WRAcc accommodates for this by including a factor of size.
+
 Another way of looking at WRAcc is as the difference between the probability of coming across a positive case within the subgroup (p(ST) with S being the subgroup and T the target) compared to the product of the two individuals (p(S) times P(T)). This product describes the probability of coming across a positive case with the subgroup, if the subgroup and target were independent (hence an uninteresting subgroup). The large this difference, the more the subgroup in question deviates from the hypothetical uninteresting subgroup. It can be proven that these two interpretations of WRAcc are equivalent.
+
 WRAcc favours subgroups that are positioned in the top-left corner of ROC space, and hence the furthest away from the diagonal, where the uninteresting subgroups reside. The isometrics of WRAcc are straight, and ly parallel to the main diagonal in ROC space that runs from the bottom-left to the top-right. WRAcc is positive for interesting subgroups, 0 for uninteresting, and negative for subgroups that identify the inverse of the target.
+
 For a dataset with prior distribution being 50%/50%, WRAcc will take on values between 0.25 and -0.25. For unbalanced targets, this range will be smaller. In the top-left and bottom-right corner of ROC space, the maximum of the range is obtained.
 
 ### Mutual Information
@@ -38,6 +45,7 @@ For a dataset with prior distribution being 50%/50%, WRAcc will take on values b
 
 * keyword: BINOMIAL
 
+The Binomial Test, like most quality measures here, strikes a balance between the size of the subgroup and its target share. However, in this measure, the size of the subgroup is involved as its square root. Since the square root function grows slower the higher its argument becomes, it doesn't necessarily favour very large subgroups. As such, this measure is suitable for finding smaller subgroups (although not too small) that still represent interesting subpopulations of the data. This measure is not recommended for smaller datasets. The isometrics of this measure are curved, and hence allow subgroups on the left of ROC space also. The top-left corner of ROC space still scores the highest.
 
 ### Accuracy
 
