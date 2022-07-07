@@ -27,6 +27,8 @@ This subgroup is added to the result list and to the candidate queue for the nex
 ## All
 Keyword: NUMERIC_ALL
 
+Tries all possible splits. Not reccommended to use this setting.
+
 ## Intervals
 Keyword: NUMERIC_INTERVALS
 
