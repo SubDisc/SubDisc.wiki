@@ -24,7 +24,7 @@ keyword: DOUBLE_BINARY
 ## Scape
 keyword: SCAPE
 
-## Multi Lable
+## Multi Label
 keyword: MULTI_LABEL
 
 ## Label Ranking
